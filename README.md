@@ -133,28 +133,6 @@ KKL,Satış,2026-10-15,2.710500,5000,13552.50,820.50,6.44,Aktif
 
 ---
 
-## Geliştiriciler İçin Derleme Notları
-
-```bash
-# Bağımlılıkları yükle
-flutter pub get
-
-# Analiz ve birim/widget testleri
-flutter analyze
-flutter test
-
-# Release APK (Android arm64)
-flutter build apk --release --target-platform android-arm64
-```
-
-### Yeni Sürüm Yayınlama (GitHub Releases)
-1. `pubspec.yaml` içindeki sürümü artırın (ör. `version: 1.0.1+2`).
-2. `flutter build apk --release --target-platform android-arm64` ile yeni APK üretin.
-3. GitHub'da `v1.0.1` etiketiyle yeni bir Release oluşturup `.apk` dosyasını asset olarak ekleyin.
-4. Mevcut kullanıcılar uygulamayı açtıklarında otomatik güncelleme uyarısı alır.
-
----
-
 ## Sık Sorulan Sorular
 
 **Uygulama açılışta neden otomatik fiyat yenilemiyor?**
